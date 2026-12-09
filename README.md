@@ -13,7 +13,6 @@
 </h3>
 
 ---
-
 ### 👨‍💻 About Me
 
 - 🔭 I’m currently learning **Competitive Programming (C++)** and **Data Science (Python)**
