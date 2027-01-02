@@ -113,10 +113,11 @@
 
 <p align="center">
   <img 
-    src="https://github-profile-trophy.vercel.app/?username=sanjeetkumarcodethrust&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" 
+    src="https://github-trophies.vercel.app/?username=sanjeetkumarcodethrust&amp;theme=tokyonight&amp;no-frame=true&amp;no-bg=true&amp;margin-w=10&amp;row=1&amp;column=6&amp;title=MultiLanguage,LongTimeUser,Commits,Repositories,PullRequest,Issues" 
     alt="GitHub Trophies"
   />
-  
+</p>
+
 <p align="center">
   <img 
     src="https://komarev.com/ghpvc/?username=sanjeetkumarcodethrust&label=Profile%20Views&color=0e75b6&style=for-the-badge" 
